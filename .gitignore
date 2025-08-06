@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Ignore Unity Library folder (auto-generated, not needed in version control)
+Library/
